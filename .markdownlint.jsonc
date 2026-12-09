@@ -1,0 +1,9 @@
+{
+  // Awesome lists must not use hard wrapping, so long lines are expected.
+  "MD013": false,
+
+  // The README header contains the PHPStan logo as an <a><img></a> element.
+  "MD033": {
+    "allowed_elements": ["a", "img"]
+  }
+}
